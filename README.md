@@ -7,9 +7,8 @@
 Building data-driven Machine Learning models and modern, interactive web applications.
 
 [![GitHub](https://img.shields.io/badge/GitHub-tanushrisapate-181717?style=flat-square&logo=github)](https://github.com/tanushrisapate)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/YOUR_LINKEDIN_HANDLE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_URL)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/tanushri-sapate-a76507320/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tanushrisapate@gmail.com)
 
 </div>
 
@@ -96,7 +95,5 @@ I'm **Tanushri**, a developer with a strong foundation in **Machine Learning & D
 
 ## Connect With Me
 
-- **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_HANDLE](https://linkedin.com/in/YOUR_LINKEDIN_HANDLE)
-- **X (Twitter):** [@YOUR_TWITTER_HANDLE](https://x.com/YOUR_TWITTER_HANDLE)
-- **Portfolio:** [YOUR_PORTFOLIO_URL](https://YOUR_PORTFOLIO_URL)
-- **Email:** [YOUR_EMAIL@example.com](mailto:YOUR_EMAIL@example.com)
+- **LinkedIn:** [linkedin.com/in/tanushri-sapate-a76507320](https://www.linkedin.com/in/tanushri-sapate-a76507320/)
+- **Email:** [tanushrisapate@gmail.com](mailto:tanushrisapate@gmail.com)
