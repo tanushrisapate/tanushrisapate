@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi there, I'm Tanushri Sapate
+# Hi there, I'm Tanushri Sapate 👋
 
-**ML & Data Science Enthusiast · Aspiring Full-Stack Developer (React & FastAPI)**
+**Full-Stack Development Student · React, TypeScript & FastAPI · ML & Data Science**
 
-Building data-driven Machine Learning models and modern, interactive web applications.
+Building end-to-end web applications, REST APIs, and AI-powered products while tracking my learning progress in public.
 
 [![GitHub](https://img.shields.io/badge/GitHub-tanushrisapate-181717?style=flat-square&logo=github)](https://github.com/tanushrisapate)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/tanushri-sapate-a76507320/)
@@ -14,18 +14,46 @@ Building data-driven Machine Learning models and modern, interactive web applica
 
 ---
 
-## About Me
+## 🚀 About Me
 
-I'm **Tanushri**, a developer with a strong foundation in **Machine Learning & Data Science** who is currently expanding into **frontend web development with JavaScript and React**. I enjoy turning ML models and data pipelines into practical, user-friendly products—from predictive maintenance and neural networks to AI-powered web apps built with React and FastAPI.
+I'm **Tanushri**, a **full-stack development student** with a strong foundation in **Machine Learning & Data Science**. I build practical, user-friendly web applications from frontend UI to backend APIs and databases—combining **React, TypeScript, and Tailwind CSS** with **FastAPI, PostgreSQL, and ML/ONNX pipelines**.
 
-- **Background:** Supervised & unsupervised ML, exploratory data analysis, neural networks, and recommendation systems
-- **Currently learning:** Modern frontend engineering with **JavaScript, React, TypeScript & Tailwind CSS**
-- **Building:** Full-stack AI & productivity apps connecting React frontends with FastAPI backends
-- **Open to:** Internships, collaborations, and entry-level opportunities in ML / Full-Stack Development
+- 🎓 **Full-Stack Student:** Strengthening core frontend, backend, database, and DSA fundamentals every week
+- 🔨 **Currently Building:** End-to-end React + FastAPI + PostgreSQL apps ([Pincher](https://github.com/tanushrisapate/Pincher), [OrbitFlow2](https://github.com/tanushrisapate/OrbitFlow2), [Webit](https://github.com/tanushrisapate/Webit))
+- 🌱 **Currently Learning:** TypeScript patterns, full-stack auth & state management, testing, and deployment workflows
+- 📝 **Auto-Updated Progress:** Maintained via [`progress.json`](./progress.json) and GitHub Actions
 
 ---
 
-## Tech Stack & Skills
+## 📈 Full-Stack Learning Progress
+
+<!-- PROGRESS:START -->
+_Current Focus:_ **Building full-stack React + FastAPI + PostgreSQL apps and sharpening DSA** · _Goal:_ **Master end-to-end TypeScript full-stack engineering, testing, and deployment**
+
+| Track | Focus Area | Progress | Status |
+| :--- | :--- | :--- | :--- |
+| **Frontend** | HTML5, CSS3, JavaScript, React 19, TypeScript, Tailwind CSS, Vite | `█████████░` **85%** | Building Apps |
+| **Backend & APIs** | Python, FastAPI, REST APIs, Pydantic, Auth & CRUD | `████████░░` **80%** | In Progress |
+| **Databases** | PostgreSQL, SQL, Schema Design & Querying | `████████░░` **75%** | In Progress |
+| **ML & AI Integration** | scikit-learn, Pandas, NumPy, TensorFlow, ONNX in web apps | `█████████░` **85%** | Applied |
+| **CS, DSA & DevOps** | Data Structures & Algorithms, Git, GitHub Actions, Testing | `███████░░░` **65%** | Daily Practice |
+
+<sub>Last updated: 2026-12-31</sub>
+<!-- PROGRESS:END -->
+
+---
+
+## 📓 Recent Learning Log
+
+<!-- LEARNING_LOG:START -->
+- **2026-12-31** — Set up automated GitHub profile progress tracking with GitHub Actions & progress.json
+- **2026-12-29** — Shipped updates across Pincher (FastAPI + ONNX + PostgreSQL), OrbitFlow2 (React 19), Webit (TS + Tailwind), and web-dev
+- **2026-12-10** — Practiced core data structures and algorithm problems in DSA_revision
+<!-- LEARNING_LOG:END -->
+
+---
+
+## 🛠️ Tech Stack & Skills
 
 **Languages**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -50,35 +78,43 @@ I'm **Tanushri**, a developer with a strong foundation in **Machine Learning & D
 ![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-**Tools**  
+**Tools & Workflow**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## Featured Projects
+## 💻 Featured Projects
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[Pincher](https://github.com/tanushrisapate/Pincher)** | AI wardrobe intelligence & outfit stylist grounded in real uploaded clothes, weather context, and color harmony | `FastAPI` · `ONNX` · `PostgreSQL` · `JS` |
+| **[OrbitFlow2](https://github.com/tanushrisapate/OrbitFlow2)** | Modern workspace, project, and drag-and-drop Kanban task management app with live analytics & activity tracking | `React 19` · `Vite` · `JavaScript` |
 | **[Webit](https://github.com/tanushrisapate/Webit)** | Content-based movie recommendation engine using cosine similarity with real-time OTT streaming links | `React` · `TypeScript` · `Tailwind` · `FastAPI` |
-| **[OrbitFlow2](https://github.com/tanushrisapate/OrbitFlow2)** | Workspace, project, and drag-and-drop Kanban task management app with live analytics & activity tracking | `React 19` · `Vite` · `JavaScript` |
+| **[web-dev](https://github.com/tanushrisapate/web-dev)** | Hands-on full-stack learning repo covering HTML5, CSS3, JavaScript, React fundamentals, and FastAPI REST APIs | `HTML5` · `CSS3` · `React` · `FastAPI` |
 | **[Machine Failure Prediction](https://github.com/tanushrisapate/machine-failure-prediction-svm)** | Predictive maintenance classification on the AI4I 2020 dataset comparing Linear and tuned RBF SVMs | `Python` · `scikit-learn` · `Jupyter` |
 | **[Wheat Seed Classification](https://github.com/tanushrisapate/wheat-seed-ann-classification)** | Multi-class wheat kernel classification using an Artificial Neural Network and exploratory visual analysis | `Python` · `ANN` · `scikit-learn` |
 | **[Customer Segmentation](https://github.com/tanushrisapate/wholesale-customer-segmentation)** | Unsupervised segmentation of wholesale customers using K-Means (Elbow & Silhouette) and Hierarchical Clustering | `Python` · `Clustering` · `Pandas` |
 
 ---
 
-## Currently Learning
+## 🔄 Recently Updated Repositories
 
-- **JavaScript & React** — state management, reusable component design, and responsive UI workflows
-- **Frontend Styling & Tooling** — Tailwind CSS, Vite, and TypeScript
-- **Full-Stack Integration** — connecting React frontends to FastAPI & PostgreSQL backends
+<!-- RECENT_REPOS:START -->
+| Repository | Description | Language | Last Pushed |
+| :--- | :--- | :--- | :--- |
+| [Pincher](https://github.com/tanushrisapate/Pincher) | AI-powered wardrobe intelligence & outfit stylist grounded in real clothes using client-side DeepFashion2 ONNX inference, CIELAB color extraction, FastAPI, and PostgreSQL. | Python | 2026-12-29 |
+| [OrbitFlow2](https://github.com/tanushrisapate/OrbitFlow2) | Modern workspace, project, and drag-and-drop Kanban task management web app built with React 19 and Vite, featuring live analytics and activity tracking. | Python | 2026-12-29 |
+| [Webit](https://github.com/tanushrisapate/Webit) | Content-based movie recommendation engine using CountVectorizer & cosine similarity with a FastAPI backend, React + TypeScript + Tailwind CSS v4 frontend, and OTT streaming links. | Jupyter Notebook | 2026-12-29 |
+| [web-dev](https://github.com/tanushrisapate/web-dev) | Hands-on web development learning repository covering HTML5, CSS3, JavaScript, React fundamentals, and Python FastAPI REST APIs. | HTML | 2026-12-29 |
+| [DSA_revision](https://github.com/tanushrisapate/DSA_revision) | _No description_ | — | 2026-12-10 |
+<!-- RECENT_REPOS:END -->
 
 ---
 
-## GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -93,7 +129,7 @@ I'm **Tanushri**, a developer with a strong foundation in **Machine Learning & D
 
 ---
 
-## Connect With Me
+## 🤝 Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/tanushri-sapate-a76507320](https://www.linkedin.com/in/tanushri-sapate-a76507320/)
 - **Email:** [tanushrisapate@gmail.com](mailto:tanushrisapate@gmail.com)

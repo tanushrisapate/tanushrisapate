@@ -1,0 +1,51 @@
+{
+  "githubUsername": "tanushrisapate",
+  "currentFocus": "Building full-stack React + FastAPI + PostgreSQL apps and sharpening DSA",
+  "currentGoal": "Master end-to-end TypeScript full-stack engineering, testing, and deployment",
+  "tracks": [
+    {
+      "track": "Frontend",
+      "focus": "HTML5, CSS3, JavaScript, React 19, TypeScript, Tailwind CSS, Vite",
+      "percent": 85,
+      "status": "Building Apps"
+    },
+    {
+      "track": "Backend & APIs",
+      "focus": "Python, FastAPI, REST APIs, Pydantic, Auth & CRUD",
+      "percent": 80,
+      "status": "In Progress"
+    },
+    {
+      "track": "Databases",
+      "focus": "PostgreSQL, SQL, Schema Design & Querying",
+      "percent": 75,
+      "status": "In Progress"
+    },
+    {
+      "track": "ML & AI Integration",
+      "focus": "scikit-learn, Pandas, NumPy, TensorFlow, ONNX in web apps",
+      "percent": 85,
+      "status": "Applied"
+    },
+    {
+      "track": "CS, DSA & DevOps",
+      "focus": "Data Structures & Algorithms, Git, GitHub Actions, Testing",
+      "percent": 65,
+      "status": "Daily Practice"
+    }
+  ],
+  "learningLog": [
+    {
+      "date": "2026-12-31",
+      "note": "Set up automated GitHub profile progress tracking with GitHub Actions & progress.json"
+    },
+    {
+      "date": "2026-12-29",
+      "note": "Shipped updates across Pincher (FastAPI + ONNX + PostgreSQL), OrbitFlow2 (React 19), Webit (TS + Tailwind), and web-dev"
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Practiced core data structures and algorithm problems in DSA_revision"
+    }
+  ]
+}
